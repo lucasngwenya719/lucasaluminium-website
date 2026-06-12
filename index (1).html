@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucas Aluminium Doors and Gates | Premium Security & Doors</title>
+    <style>
+        /* Modern Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: #1a252f;
+            color: #ffffff;
+            padding: 1.5rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .logo span {
+            color: #3498db;
+        }
+
+        .contact-btn {
+            background-color: #3498db;
+            color: #fff;
+            padding: 0.6rem 1.2rem;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: background 0.3s ease;
+        }
+
+        .contact-btn:hover {
+            background-color: #2980b9;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(26, 37, 47, 0.85), rgba(26, 37, 47, 0.85)), url('gate23.jpg') no-repeat center center/cover;
+            color: white;
+            padding: 5rem 2rem;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #bdc3c7;
+            margin-bottom: 2rem;
+        }
+
+        .whatsapp-btn {
+            background-color: #25D366;
+            color: white;
+            padding: 0.8rem 1.8rem;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            display: inline-block;
+            transition: background 0.3s ease;
+            box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+        }
+
+        .whatsapp-btn:hover {
+            background-color: #128C7E;
+        }
+
+        /* Catalog & Video Containers */
+        .catalog-container, .video-container {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 3rem;
+            position: relative;
+            color: #2c3e50;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: #3498db;
+            margin: 0.5rem auto 0 auto;
+            border-radius: 2px;
+        }
+
+        /* Grid Layouts */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 2.5rem;
+        }
+
+        /* Product Cards */
+        .product-card {
+            background: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .image-container {
+            width: 100%;
+            height: 250px;
+            background-color: #eaeded;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .product-card:hover img {
+            transform: scale(1.05);
+        }
+
+        .product-info {
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .product-tag {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            font-weight: 700;
+            color: #3498db;
+            margin-bottom: 0.5rem;
+            letter-spacing: 1px;
+        }
+
+        .product-title {
+            font-size: 1.25rem;
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-price {
+            font-size: 1.3rem;
+            color: #e74c3c;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+        }
+
+        .product-description {
+            font-size: 0.95rem;
+            color: #7f8c8d;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+
+        .quote-btn {
+            display: block;
+            text-align: center;
+            background-color: #2c3e50;
+            color: #ffffff;
+            padding: 0.75rem;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: background 0.3s ease;
+            margin-top: auto;
+        }
+
+        .quote-btn:hover {
+            background-color: #3498db;
+        }
+
+        /* Video Showcase Cards */
+        .video-card {
+            background: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .video-wrapper {
+            width: 100%;
+            height: 450px; /* Tall formatting works best for smartphone video clips */
+            background-color: #000;
+        }
+
+        .video-wrapper video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .video-info {
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .video-info h3 {
+            font-size: 1.2rem;
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+
+        .video-info p {
+            font-size: 0.95rem;
+            color: #7f8c8d;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1a252f;
+            color: #bdc3c7;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 5rem;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .nav-container {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            .video-wrapper {
+                height: 400px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <h1>Lucas <span>Aluminium</span></h1>
+            </div>
+            <a href="#catalog" class="contact-btn">View Products</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Lucas Aluminium Doors and Gates</h1>
+            <p>High-quality, durable aluminium installations and advanced security trellis systems custom-built for your property.</p>
+            <a href="https://wa.me/27628202218?text=Hi%20Lucas%20Aluminium,%20I%20am%20interested%20in%20a%20quote%20for%20your%20doors%20and%20gates." class="whatsapp-btn" target="_blank">Chat on WhatsApp</a>
+        </div>
+    </section>
+
+    <main class="catalog-container" id="catalog">
+        <h2 class="section-title">Our Products & Estimates</h2>
+        
+        <div class="product-grid">
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate1.jpg.jpeg" alt="Retractable Trellis Patio Gate">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Security Gates</span>
+                    <h3 class="product-title">Patio Trellis Security Gate</h3>
+                    <div class="product-price">From R3,800</div>
+                    <p class="product-description">Heavy-duty retractable trellis security gate perfect for securing large sliding glass patio doors.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate1.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Patio Trellis Security Gate (gate1.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate2.jpg.jpeg" alt="Laser-Cut Garden Gate">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Decorative Gates</span>
+                    <h3 class="product-title">Laser-Cut Swirl Garden Gate</h3>
+                    <div class="product-price">From R6,500</div>
+                    <p class="product-description">Elegant custom laser-cut privacy barrier featuring a unique organic floral/swirl design pattern.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate2.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Laser-Cut Swirl Garden Gate (gate2.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate3.jpg.jpeg" alt="Horizontal Window Burglar Bars">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Window Security</span>
+                    <h3 class="product-title">Modern Horizontal Burglar Bars</h3>
+                    <div class="product-price">From R1,400</div>
+                    <p class="product-description">Internal horizontal protective window bars designed to look clean while maximizing bedroom security.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate3.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Modern Horizontal Burglar Bars (gate3.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate4.jpg.jpeg" alt="White Balcony Trellis Gate">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Security Gates</span>
+                    <h3 class="product-title">White Powder-Coated Trellis Gate</h3>
+                    <div class="product-price">From R3,400</div>
+                    <p class="product-description">Slam-lock white security trellis gate constructed perfectly to protect bedroom balcony exits.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate4.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the White Powder-Coated Trellis Gate (gate4.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate5.jpg.jpeg" alt="Arched Entryway Security Gate">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Custom Gates</span>
+                    <h3 class="product-title">Arched Alcove Security Gate</h3>
+                    <div class="product-price">From R4,500</div>
+                    <p class="product-description">Custom engineered retractable structural gate designed specifically for arched brick entryways.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate5.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Arched Alcove Security Gate (gate5.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate6.jpg.jpeg" alt="Vertical Slat Privacy Barrier">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Aluminium Slats</span>
+                    <h3 class="product-title">Charcoal Vertical Slat Screen</h3>
+                    <div class="product-price">From R5,800</div>
+                    <p class="product-description">Sleek minimalist vertical privacy slatted panels built for modern boundaries and contemporary balcony designs.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate6.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Charcoal Vertical Slat Screen (gate6.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate7.jpg.jpeg" alt="Double Entrance Trellis Gate">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Security Gates</span>
+                    <h3 class="product-title">Double-Door Trellis System</h3>
+                    <div class="product-price">From R5,200</div>
+                    <p class="product-description">Robust heavy-duty double center-locking trellis security system engineered for front main entryways.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate7.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Double-Door Trellis System (gate7.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate8.jpg.jpeg" alt="Horizontal Slat Pedestrian Gate">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Pedestrian Gates</span>
+                    <h3 class="product-title">Matte Grey Horizontal Slat Gate</h3>
+                    <div class="product-price">From R4,200</div>
+                    <p class="product-description">Durable luxury horizontal slatted aluminium gate with manual bolt latches for side access pathways.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate8.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Matte Grey Horizontal Slat Gate (gate8.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate9.jpg.jpeg" alt="Sunburst Geometric Security Gate">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Custom Gates</span>
+                    <h3 class="product-title">Geometric Radial Security Gate</h3>
+                    <div class="product-price">From R3,900</div>
+                    <p class="product-description">Premium swing door option showcasing a beautifully styled geometric sunburst radial protection layout.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate9.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Geometric Radial Security Gate (gate9.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate10.jpg.jpeg" alt="Aluminium Folding Sliding Door">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Aluminium Doors</span>
+                    <h3 class="product-title">Multi-Panel Aluminium Bi-Fold Door</h3>
+                    <div class="product-price">From R14,500</div>
+                    <p class="product-description">High-end white powder-coated folding-sliding glass panel door setup to bridge internal spaces smoothly with patios.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate10.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Multi-Panel Aluminium Bi-Fold Door (gate10.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate 14.jpg.jpeg" alt="Laser-Cut Pattern Driveway Gate">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Driveway Gates</span>
+                    <h3 class="product-title">Modern Laser-Cut Slit Driveway Gate</h3>
+                    <div class="product-price">From R18,500</div>
+                    <p class="product-description">Premium dual-swing matte black security driveway gate featuring contemporary abstract vertical laser-cut architectural slits.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate 14.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Modern Laser-Cut Slit Driveway Gate (gate 14.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate 15.jpg.jpeg" alt="Double Diamond Glass Security Door">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Security Doors</span>
+                    <h3 class="product-title">Trellis Glass Shield Main Entrance</h3>
+                    <div class="product-price">From R6,800</div>
+                    <p class="product-description">A robust combination frame featuring a structural internal diamond pane geometry overlaid with high-strength retractable steel security bars.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate 15.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Trellis Glass Shield Main Entrance (gate 15.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate 16.jpg.jpeg" alt="Glass Block Trellis Gate">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Security Gates</span>
+                    <h3 class="product-title">Full-Width Retractable Front Barrier</h3>
+                    <div class="product-price">From R4,900</div>
+                    <p class="product-description">Custom fitted wide-span slam-lock retractable gate securing both a traditional wooden front door and a decorative glass-brick accent window.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate 16.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Full-Width Retractable Front Barrier (gate 16.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate 17.jpg.jpeg" alt="Heavy Duty Louvered Security Gate">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Custom Gates</span>
+                    <h3 class="product-title">Louvered Horizontal Swing Gate</h3>
+                    <div class="product-price">From R5,500</div>
+                    <p class="product-description">Heavy steel/aluminium swing gate balancing high-security requirements with modern architectural horizontal lines and a premium finish.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate 17.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Louvered Horizontal Swing Gate (gate 17.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate 18.jpg" alt="Sliding Door Trellis Security">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Security Gates</span>
+                    <h3 class="product-title">Sliding Door & Side Window Trellis</h3>
+                    <div class="product-price">From R7,200</div>
+                    <p class="product-description">Integrated multi-panel retractable trellis security system matching a large sliding glass patio door alongside connected top-hung ventilation windows.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate 18.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Sliding Door and Side Window Trellis (gate 18.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate 19.jpg" alt="Diamond Mesh Swing Security Gate">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Security Gates</span>
+                    <h3 class="product-title">Traditional Diamond Mesh Swing Gate</h3>
+                    <div class="product-price">From R3,200</div>
+                    <p class="product-description">Classic rigid outer frame built with intersecting internal diamond steel gridwork and decorative centerpiece studs for external kitchen or passage doors.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate 19.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Traditional Diamond Mesh Swing Gate (gate 19.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate 20.jpg" alt="Horizontal Slat Alcove Gate">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Aluminium Slats</span>
+                    <h3 class="product-title">Luxury Privacy Horizontal Slat Screen</h3>
+                    <div class="product-price">From R8,500</div>
+                    <p class="product-description">Stunning architectural entryway gate with matching fixed side panels featuring tight horizontal slats designed for ultimate privacy and high curb appeal.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate 20.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Luxury Privacy Horizontal Slat Screen (gate 20.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate 21.jpg" alt="Window Retractable Trellis Fix">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Window Security</span>
+                    <h3 class="product-title">Retractable Window Trellis Bar</h3>
+                    <div class="product-price">From R1,900</div>
+                    <p class="product-description">Premium quality internal retractable trellis barrier customized to lock down standard aluminum bedroom and lounge window configurations.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate 21.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Retractable Window Trellis Bar (gate 21.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate 22.jpg" alt="Aluminium Window Frame Profiles">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Aluminium Windows</span>
+                    <h3 class="product-title">Charcoal Architectural Aluminum Window</h3>
+                    <div class="product-price">From R4,200</div>
+                    <p class="product-description">Custom fitted multi-pane matte charcoal aluminum window frame containing reliable top-hung open vents and reflective safety glass panes.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate 22.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Charcoal Architectural Aluminum Window (gate 22.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate 23.jpg" alt="Sliding Horizontal Slat Driveway Gate">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Driveway Gates</span>
+                    <h3 class="product-title">Hi-Tech Automated Slat Sliding Gate</h3>
+                    <div class="product-price">From R22,000</div>
+                    <p class="product-description">Elite heavy-duty automated horizontal slatted tracking sliding driveway gate setup, integrated alongside a matched pedestrian access walk-gate.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate 23.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Hi-Tech Automated Slat Sliding Gate (gate 23.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate 24.jpg" alt="Double Swing Mesh Security Gate">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Security Gates</span>
+                    <h3 class="product-title">Double Swing Diamond Security Gate</h3>
+                    <div class="product-price">From R5,900</div>
+                    <p class="product-description">Heavy-duty double swing gate utilizing a reinforced classic mesh style frame to protect broad open archways and double front doors.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate 24.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Double Swing Diamond Security Gate (gate 24.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate 25.jpg" alt="Modern Slat Boundary Gate">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Aluminium Slats</span>
+                    <h3 class="product-title">Urban Horizontal Slat Access Gate</h3>
+                    <div class="product-price">From R4,600</div>
+                    <p class="product-description">Chic matte charcoal pedestrian entry gate matching standard concrete boundary columns to ensure clean exterior aesthetics.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate 25.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Urban Horizontal Slat Access Gate (gate 25.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate 26.jpg" alt="Fixed Trellis Window Guard">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Window Security</span>
+                    <h3 class="product-title">Fixed Trellis Window Fixture</h3>
+                    <div class="product-price">From R1,650</div>
+                    <p class="product-description">Sturdy, non-retractable fixed trellis framing installed onto external kitchen or bathroom window spaces for reliable round-the-clock defense.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate 26.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Fixed Trellis Window Fixture (gate 26.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate 27.jpg" alt="Aluminium Balustrade System">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Balustrades</span>
+                    <h3 class="product-title">Modern Horizontal Balcony Balustrade</h3>
+                    <div class="product-price">From R2,100 per meter</div>
+                    <p class="product-description">High-grade powder-coated safety railing built for multi-story exterior balconies, decks, or internal stairwells.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate 27.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Modern Horizontal Balcony Balustrade (gate 27.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate 28.jpg" alt="Slam-Lock Trellis Security Door">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Security Gates</span>
+                    <h3 class="product-title">Ultra-Secure Slam-Lock Trellis Gate</h3>
+                    <div class="product-price">From R3,600</div>
+                    <p class="product-description">Premium residential single retractable entryway barrier featuring a swift slam-lock mechanism for emergency closing protection.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate 28.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Ultra-Secure Slam-Lock Trellis Gate (gate 28.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <img src="gate 29.jpg" alt="Vertical Slat Compound Gate">
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Aluminium Slats</span>
+                    <h3 class="product-title">Sleek Vertical Slat Compound Gate</h3>
+                    <div class="product-price">From R6,200</div>
+                    <p class="product-description">Contemporary vertical slatted privacy gate engineered with minimalist aesthetics to provide elite pathway security.</p>
+                    <a href="mailto:lucasaluminiumgates@gmail.com?subject=Quote Request for gate 29.jpg&body=Hi Lucas Aluminium,%0D%0A%0D%0AI would like a final quote for the Sleek Vertical Slat Compound Gate (gate 29.jpg)." class="quote-btn">Request a Quote</a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <section class="video-container">
+        <h2 class="section-title">Our Work in Action</h2>
+        
+        <div class="video-grid">
+            
+            <div class="video-card">
+                <div class="video-wrapper">
+                    <video controls preload="metadata">
+                        <source src="Video 1.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="video-info">
+                    <h3>Slam-Lock Trellis Installation Testing</h3>
+                    <p>Demonstrating smooth sliding action and heavy-duty structural locking response on a finished main residential door installation.</p>
+                </div>
+            </div>
+
+            <div class="video-card">
+                <div class="video-wrapper">
+                    <video controls preload="metadata">
+                        <source src="video 2.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="video-info">
+                    <h3>Retractable Security Gate Fluidity Check</h3>
+                    <p>A quick verification of our track system alignment, showing how effortlessly the security grid collapses away into its structural profile side channels.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Lucas Aluminium Doors and Gates. All Rights Reserved. Built for strength and security.</p>
+    </footer>
+
+</body>
+</html>
